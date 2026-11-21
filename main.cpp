@@ -31,6 +31,7 @@ GardenSimulation simulation;
 ResultsManager results; 
 int main() {
     int choice;
+    results.setSimulation(&simulation);
 
     do {
         showMenu();
@@ -51,18 +52,19 @@ switch (choice) {
     case 2:
         simulation.simulateRainfall();
         break;
-
     case 3:
-        controller.runTimerController();
-        break;
+    controller.runTimerController();
+    results.setTimerWaterUsed(controller.getTimerWaterUsed());
+    break;
 
     case 4:
-        controller.runSmartController();
-        break;
+    controller.runSmartController(simulation);
+    results.setSmartWaterUsed(controller.getSmartWaterUsed());
+    break;
 
     case 5:
-        results.compareWaterUsage();
-        break;
+    results.compareWaterUsage();
+    break;
 
     case 6:
         results.saveResultsToCSV();
