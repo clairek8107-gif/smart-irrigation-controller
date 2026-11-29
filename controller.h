@@ -1,6 +1,11 @@
+// Smart Irrigation Controller - Iteration 4
+// File: controller.h
+// Owner: Nyesha Sinha
+// Purpose: Defines the irrigation controller class.
 
 #ifndef CONTROLLER_H
 #define CONTROLLER_H
+
 #include "simulation.h"
 
 class IrrigationController {
@@ -11,14 +16,21 @@ private:
     double timerWaterUsed;
     double smartWaterUsed;
 
+    int timerDays;
+    int smartDays;
+
 public:
     IrrigationController();
 
-    void runTimerController();
-    void runSmartController(GardenSimulation& simulation);
-    void changeSettings();
+    bool runTimerController();
+    bool runSmartController(GardenSimulation& simulation);
+    bool changeSettings();
+
     double getTimerWaterUsed() const;
     double getSmartWaterUsed() const;
+
+    int getTimerDays() const;
+    int getSmartDays() const;
 };
 
 #endif
