@@ -21,12 +21,13 @@ void IrrigationController::runTimerController() {
     cout << "Enter number of simulation days: ";
     cin >> days;
 
-    if (cin.fail() || days <= 0) {
-        cout << "Invalid number of days.\n";
-        cin.clear();
-        cin.ignore(numeric_limits<streamsize>::max(), '\n');
-        return;
-    }
+   if (cin.fail() || days <= 0 || days > MAX_DAYS) {
+    cout << "Invalid number of days. Enter 1 to "
+         << MAX_DAYS << ".\n";
+    cin.clear();
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+    return;
+}
 
     cout << "\nWatering every " << wateringInterval
          << " days.\n";
