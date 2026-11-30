@@ -1,19 +1,19 @@
-#include "controller.h"
+// Smart Irrigation Controller - Iteration 4
+// File: main.cpp
+// Owner: Nyesha Sinha
+// Purpose: Provides the main menu and integrates all classes.
+
 #include <iostream>
+#include <sstream>
+#include <string>
 #include <limits>
+#include "controller.h"
 #include "simulation.h"
 #include "results.h"
+
 using namespace std;
 
-// Function declarations
-void simulateSoilMoisture();
-void simulateRainfall();
-void runTimerController();
-void runSmartController();
-void compareWaterUsage();
-void saveResultsToCSV();
-void changeSettings();
-
+// Displays the available menu options - Nyesha
 void showMenu() {
     cout << "\n===== SMART IRRIGATION CONTROLLER =====\n";
     cout << "1. Run Soil Moisture Simulation\n";
@@ -26,68 +26,132 @@ void showMenu() {
     cout << "0. Exit\n";
     cout << "Enter your choice: ";
 }
-IrrigationController controller;
-GardenSimulation simulation;
-ResultsManager results; 
+
+// Validates the entire menu input - Nyesha
+bool readMenuChoice(int& choice) {
+    string line;
+
+    if (!getline(cin, line)) {
+        return false;
+    }
+
+    istringstream input(line);
+    char extra;
+
+    return (input >> choice) && !(input >> extra);
+}
+
+// Controls program execution and class integration - Nyesha
 int main() {
-    int choice;
+    IrrigationController controller;
+    GardenSimulation simulation;
+    ResultsManager results;
+
     results.setSimulation(&simulation);
 
-    do {
+    bool timerComplete = false;
+    bool smartComplete = false;
+
+    while (true) {
         showMenu();
 
-        if (!(cin >> choice)) {
-            cout << "Invalid input. Enter a number.\n";
-            cin.clear();
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        int choice;
+
+        if (!readMenuChoice(choice)) {
+            if (cin.eof()) {
+                cout << "\nExiting program...\n";
+                return 0;
+            }
+
+            cout << "Invalid input. Enter a whole number.\n";
             continue;
         }
 
-       
-switch (choice) {
-    case 1:
-        simulation.simulateSoilMoisture();
-        break;
+        switch (choice) {
+            case 1: {
+                bool neededRain = !simulation.hasSimulationData();
 
-    case 2:
-        simulation.simulateRainfall();
-        break;
-    case 3:
-    controller.runTimerController();
-    results.setTimerWaterUsed(controller.getTimerWaterUsed());
-    break;
+                simulation.simulateSoilMoisture();
 
-    case 4:
-    controller.runSmartController(simulation);
-    results.setSmartWaterUsed(controller.getSmartWaterUsed());
-    break;
+                if (neededRain && simulation.hasSimulationData()) {
+                    cin.ignore(
+                        numeric_limits<streamsize>::max(), '\n'
+                    );
+                }
 
-    case 5:
-    results.compareWaterUsage();
-    break;
+                break;
+            }
 
-    case 6:
-        results.saveResultsToCSV();
-        break;
+            case 2:
+                simulation.simulateRainfall();
 
-    case 7:
-        controller.changeSettings();
-        break;
+                if (cin.good()) {
+                    cin.ignore(
+                        numeric_limits<streamsize>::max(), '\n'
+                    );
+                }
 
-    case 0:
-        cout << "Exiting program...\n";
-        break;
+                smartComplete = false;
+                results.setSmartWaterUsed(0.0);
+                break;
 
-    default:
-        cout << "Invalid choice. Try again.\n";
+            case 3:
+                if (controller.runTimerController()) {
+                    results.setTimerWaterUsed(
+                        controller.getTimerWaterUsed()
+                    );
+                    timerComplete = true;
+                }
+                break;
+
+            case 4:
+                if (controller.runSmartController(simulation)) {
+                    results.setSmartWaterUsed(
+                        controller.getSmartWaterUsed()
+                    );
+                    smartComplete = true;
+                }
+                break;
+
+            case 5:
+                if (!timerComplete || !smartComplete) {
+                    cout << "Run both controllers first.\n";
+                } else if (controller.getTimerDays()
+                           != controller.getSmartDays()) {
+                    cout << "Simulation durations must match.\n";
+                } else {
+                    results.compareWaterUsage();
+                }
+                break;
+
+            case 6:
+                if (!timerComplete || !smartComplete) {
+                    cout << "Complete both controllers "
+                         << "before exporting results.\n";
+                } else if (controller.getTimerDays()
+                           != controller.getSmartDays()) {
+                    cout << "Simulation durations must match.\n";
+                } else {
+                    results.saveResultsToCSV();
+                }
+                break;
+
+            case 7:
+                if (controller.changeSettings()) {
+                    timerComplete = false;
+                    smartComplete = false;
+
+                    results.setTimerWaterUsed(0.0);
+                    results.setSmartWaterUsed(0.0);
+                }
+                break;
+
+            case 0:
+                cout << "Exiting program...\n";
+                return 0;
+
+            default:
+                cout << "Invalid choice. Try again.\n";
+        }
+    }
 }
-
-
-    } while (choice != 0);
-
-    return 0;
-}
-
-
-
-
