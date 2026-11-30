@@ -1,0 +1,28 @@
+INPUT: 4\\n0\\n
+----
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== SMART CONTROLLER =====
+No rainfall data available. Run the rainfall simulation first.
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: Exiting program...
+----
+exit code: 0

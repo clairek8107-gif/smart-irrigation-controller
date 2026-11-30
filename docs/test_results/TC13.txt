@@ -1,0 +1,93 @@
+INPUT: 2\\n3\\n4\\n3\\n3\\n5\\n0\\n
+----
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== RAINFALL SIMULATION =====
+Enter number of simulation days (1-365, 30 or more recommended): 
+Day	Rain (mm)	Rain tomorrow?
+1	0		Yes
+2	9		No
+3	0		No
+
+Rainy days: 1 of 3
+Total rainfall: 9 mm
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== SMART CONTROLLER =====
+Moisture threshold: 30%
+Water per session: 5 liters
+
+Day	Rain (mm)	Moisture (%)	Watering
+1	0		44		No
+2	9		47		No
+3	0		41		No
+
+Watering days: 0 of 3
+Total water used: 0 liters
+Final soil moisture: 41%
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== TIMER CONTROLLER =====
+Enter number of simulation days: 
+Watering every 2 days.
+Day 1: No watering
+Day 2: Watering - 5 liters
+Day 3: No watering
+
+Total water used: 5 liters
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== WATER USAGE COMPARISON =====
+Simulation length: 3 days
+Timer controller: 5 liters
+Smart controller: 0 liters
+Water saved: 5 liters (100%)
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: Exiting program...
+----
+exit code: 0

@@ -6,3 +6,6 @@ irrigation
 
 # C++ build files
 *.o
+
+# Program output
+irrigation_results.csv
