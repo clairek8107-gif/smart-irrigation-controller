@@ -221,7 +221,7 @@ Water saved: 35 liters (47%)
 0. Exit
 Enter your choice: 
 ===== SAVE RESULTS TO CSV =====
-Results saved to irrigation_results.csv (summary and 30 daily rows)
+Results saved to irrigation_results.csv
 
 ===== SMART IRRIGATION CONTROLLER =====
 1. Run Soil Moisture Simulation
@@ -237,7 +237,6 @@ Enter your choice: Exiting program...
 exit code: 0
 
 === irrigation_results.csv ===
-Summary
 Simulation Days,30
 Controller,Water Used (liters)
 Timer,75

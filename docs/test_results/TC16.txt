@@ -135,7 +135,9 @@ Total water used: 25 liters
 0. Exit
 Enter your choice: 
 ===== WATER USAGE COMPARISON =====
-Simulation durations must match. Timer ran 10 days, smart ran 30 days. Rerun the timer controller with 30 days.
+Simulation durations must match.
+Timer ran 10 days, smart ran 30 days.
+Rerun the timer controller with 30 days.
 
 ===== SMART IRRIGATION CONTROLLER =====
 1. Run Soil Moisture Simulation

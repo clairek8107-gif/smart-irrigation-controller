@@ -192,7 +192,8 @@ Total rainfall: 36 mm
 0. Exit
 Enter your choice: 
 ===== WATER USAGE COMPARISON =====
-The rainfall data changed after the smart controller ran. Rerun the smart controller (4).
+The rainfall data changed after the smart controller ran.
+Rerun the smart controller (4).
 
 ===== SMART IRRIGATION CONTROLLER =====
 1. Run Soil Moisture Simulation
@@ -205,7 +206,8 @@ The rainfall data changed after the smart controller ran. Rerun the smart contro
 0. Exit
 Enter your choice: 
 ===== SAVE RESULTS TO CSV =====
-The rainfall data changed after the smart controller ran. Rerun the smart controller (4).
+The rainfall data changed after the smart controller ran.
+Rerun the smart controller (4).
 Nothing was saved.
 
 ===== SMART IRRIGATION CONTROLLER =====

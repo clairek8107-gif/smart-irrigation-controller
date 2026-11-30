@@ -6,37 +6,22 @@
 #include <iostream>
 #include <sstream>
 #include <string>
-#include <cmath>
 #include <cstdlib>
 #include "simulation.h"
 
 using namespace std;
 
-// Reads one whole line and checks it is a single number with nothing after it - Claire
-// Returns false for letters, "12abc", decimals in place of whole numbers, or closed input.
-// Sets wasBlank to true if the user only pressed Enter.
-template <typename T>
-static bool readWholeLineNumber(T& value, bool& wasBlank) {
+// Reads one line and checks that it is exactly one whole number - Claire
+// "abc", "12abc" and "3.5" are all rejected.
+static bool readWholeNumber(int& value) {
     string line;
-    wasBlank = false;
-
     if (!getline(cin, line)) {
         return false;
     }
 
-    if (line.find_first_not_of(" \t\r") == string::npos) {
-        wasBlank = true;
-        return false;
-    }
-
-    istringstream input(line);
+    stringstream input(line);
     char extra;
-
-    if (!(input >> value) || (input >> extra)) {
-        return false;
-    }
-
-    return isfinite(static_cast<double>(value));
+    return (input >> value) && !(input >> extra);
 }
 
 // Sets the starting values before any simulation is run - Claire
@@ -47,28 +32,19 @@ GardenSimulation::GardenSimulation() {
     hasData = false;
     hasMoistureData = false;
     runNumber = 0;
-
-    for (int i = 0; i < MAX_DAYS; i++) {
-        rainfall[i] = 0;
-        moisture[i] = 0.0;
-    }
 }
 
 // T02: makes random rainfall for each day (25% chance, 2 to 15 mm) - Claire
 void GardenSimulation::simulateRainfall() {
     int days;
-    bool wasBlank;
 
     cout << "\n===== RAINFALL SIMULATION =====\n";
     cout << "Enter number of simulation days (1-" << MAX_DAYS
          << ", 30 or more recommended): ";
 
-    if (!readWholeLineNumber(days, wasBlank) || days <= 0 || days > MAX_DAYS) {
+    if (!readWholeNumber(days) || days < 1 || days > MAX_DAYS) {
         cout << "Invalid number of days. Enter a whole number from 1 to "
              << MAX_DAYS << ".\n";
-        if (hasData) {
-            cout << "The previous rainfall data was kept.\n";
-        }
         return;
     }
 
@@ -83,12 +59,11 @@ void GardenSimulation::simulateRainfall() {
         } else {
             rainfall[i] = 0;
         }
-        moisture[i] = 0.0;
     }
 
     hasData = true;
-    hasMoistureData = false;   // old moisture values no longer match the new rain
-    runNumber++;
+    hasMoistureData = false;   // old moisture values do not match the new rain
+    runNumber++;               // lets the results know the rain has changed
 
     int rainyDays = 0;
     int totalRain = 0;
@@ -128,23 +103,25 @@ void GardenSimulation::simulateSoilMoisture() {
         }
     }
 
-    double start;
-    bool wasBlank;
-
+    // Ask for the starting moisture. Pressing Enter uses 50%.
     cout << "\nEnter starting soil moisture (0-100 %, press Enter for 50): ";
 
-    if (!readWholeLineNumber(start, wasBlank)) {
-        if (!wasBlank) {
-            cout << "Invalid moisture. Enter a number from 0 to 100.\n";
-            return;
-        }
-        start = 50.0;
-    } else if (start < 0.0 || start > 100.0) {
-        cout << "Invalid moisture. Enter a number from 0 to 100.\n";
+    string line;
+    if (!getline(cin, line)) {
         return;
     }
 
-    double current = start;
+    double current = 50.0;
+    if (line != "") {
+        stringstream input(line);
+        char extra;
+        if (!(input >> current) || (input >> extra)
+            || current < 0.0 || current > 100.0) {
+            cout << "Invalid moisture. Enter a number from 0 to 100.\n";
+            return;
+        }
+    }
+
     int dryDays = 0;
 
     cout << "\nStarting moisture: " << current << "% (no watering)\n";
@@ -190,7 +167,7 @@ bool GardenSimulation::hasMoistureResults() const {
     return hasMoistureData;
 }
 
-// Returns which rainfall run the current data comes from (0 = none yet) - Claire
+// Returns how many times rainfall has been made (0 = never) - Claire
 int GardenSimulation::getRunNumber() const {
     return runNumber;
 }
@@ -225,13 +202,6 @@ double GardenSimulation::getMoistureOnDay(int day) const {
 // Loses 6% to drying, gains 1% per mm of rain and 3% per liter of water.
 double GardenSimulation::nextMoisture(double currentMoisture, int day,
                                       double waterLiters) const {
-    if (!isfinite(currentMoisture)) {
-        currentMoisture = 0.0;
-    }
-    if (!isfinite(waterLiters) || waterLiters < 0.0) {
-        waterLiters = 0.0;
-    }
-
     double result = currentMoisture - 6.0
                   + getRainfallOnDay(day) * 1.0
                   + waterLiters * 3.0;

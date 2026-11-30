@@ -6,7 +6,6 @@
 #ifndef RESULTS_H
 #define RESULTS_H
 
-#include <string>
 #include "simulation.h"
 
 class ResultsManager {
@@ -17,11 +16,10 @@ private:
     int smartDays;
     bool timerDone;
     bool smartDone;
-    int smartRunNumber;              // rainfall run the smart result was made from
+    int smartRunNumber;              // which rainfall run the smart result used
     GardenSimulation* simulation;    // points to the garden data for the CSV
 
-    bool resultsAreReady(std::string& reason) const;
-    double percentSaved() const;
+    bool resultsAreReady() const;
 
 public:
     ResultsManager();
@@ -29,10 +27,9 @@ public:
     void compareWaterUsage();
     void saveResultsToCSV();
 
-    // The menu calls these after each controller finishes
+    // The menu calls these after a controller runs or the settings change
     void setTimerResult(double liters, int days);
     void setSmartResult(double liters, int days);
-    void clearSmartResult();
     void clearAllResults();
     void setSimulation(GardenSimulation* sim);
 };

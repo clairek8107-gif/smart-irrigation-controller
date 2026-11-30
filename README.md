@@ -92,7 +92,7 @@ Smart controller: 40 liters
 Water saved: 35 liters (47%)
 
 Enter your choice: 6
-Results saved to irrigation_results.csv (summary and 30 daily rows)
+Results saved to irrigation_results.csv
 
 Enter your choice: 0
 Exiting program...
