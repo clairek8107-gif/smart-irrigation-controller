@@ -1,0 +1,32 @@
+INPUT: 1\\nabc\\n0\\n
+----
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== SOIL MOISTURE SIMULATION =====
+No rainfall data yet. Running the rainfall simulation first.
+
+===== RAINFALL SIMULATION =====
+Enter number of simulation days (1-365, 30 or more recommended): Invalid number of days. Enter a whole number from 1 to 365.
+Soil moisture simulation cancelled.
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: Exiting program...
+----
+exit code: 0

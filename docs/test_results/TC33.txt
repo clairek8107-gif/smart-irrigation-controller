@@ -1,0 +1,222 @@
+INPUT: 2\\n30\\n4\\n3\\n30\\n2\\n20\\n5\\n6\\n0\\n
+----
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== RAINFALL SIMULATION =====
+Enter number of simulation days (1-365, 30 or more recommended): 
+Day	Rain (mm)	Rain tomorrow?
+1	0		Yes
+2	9		No
+3	0		Yes
+4	11		No
+5	0		No
+6	0		No
+7	0		No
+8	0		No
+9	0		Yes
+10	14		Yes
+11	2		No
+12	0		No
+13	0		No
+14	0		No
+15	0		No
+16	0		No
+17	0		No
+18	0		No
+19	0		No
+20	0		No
+21	0		No
+22	0		Yes
+23	4		No
+24	0		No
+25	0		No
+26	0		No
+27	0		No
+28	0		No
+29	0		No
+30	0		No
+
+Rainy days: 5 of 30
+Total rainfall: 40 mm
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== SMART CONTROLLER =====
+Moisture threshold: 30%
+Water per session: 5 liters
+
+Day	Rain (mm)	Moisture (%)	Watering
+1	0		44		No
+2	9		47		No
+3	0		41		No
+4	11		46		No
+5	0		40		No
+6	0		34		No
+7	0		28		No
+8	0		37		Yes
+9	0		31		No
+10	14		39		No
+11	2		35		No
+12	0		29		No
+13	0		38		Yes
+14	0		32		No
+15	0		26		No
+16	0		35		Yes
+17	0		29		No
+18	0		38		Yes
+19	0		32		No
+20	0		26		No
+21	0		35		Yes
+22	0		29		No
+23	4		42		Yes
+24	0		36		No
+25	0		30		No
+26	0		24		No
+27	0		33		Yes
+28	0		27		No
+29	0		36		Yes
+30	0		30		No
+
+Watering days: 8 of 30
+Total water used: 40 liters
+Final soil moisture: 30%
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== TIMER CONTROLLER =====
+Enter number of simulation days: 
+Watering every 2 days.
+Day 1: No watering
+Day 2: Watering - 5 liters
+Day 3: No watering
+Day 4: Watering - 5 liters
+Day 5: No watering
+Day 6: Watering - 5 liters
+Day 7: No watering
+Day 8: Watering - 5 liters
+Day 9: No watering
+Day 10: Watering - 5 liters
+Day 11: No watering
+Day 12: Watering - 5 liters
+Day 13: No watering
+Day 14: Watering - 5 liters
+Day 15: No watering
+Day 16: Watering - 5 liters
+Day 17: No watering
+Day 18: Watering - 5 liters
+Day 19: No watering
+Day 20: Watering - 5 liters
+Day 21: No watering
+Day 22: Watering - 5 liters
+Day 23: No watering
+Day 24: Watering - 5 liters
+Day 25: No watering
+Day 26: Watering - 5 liters
+Day 27: No watering
+Day 28: Watering - 5 liters
+Day 29: No watering
+Day 30: Watering - 5 liters
+
+Total water used: 75 liters
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== RAINFALL SIMULATION =====
+Enter number of simulation days (1-365, 30 or more recommended): 
+Day	Rain (mm)	Rain tomorrow?
+1	0		Yes
+2	9		No
+3	0		Yes
+4	11		No
+5	0		No
+6	0		No
+7	0		No
+8	0		No
+9	0		Yes
+10	14		Yes
+11	2		No
+12	0		No
+13	0		No
+14	0		No
+15	0		No
+16	0		No
+17	0		No
+18	0		No
+19	0		No
+20	0		No
+
+Rainy days: 4 of 20
+Total rainfall: 36 mm
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== WATER USAGE COMPARISON =====
+The rainfall data changed after the smart controller ran. Rerun the smart controller (4).
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== SAVE RESULTS TO CSV =====
+The rainfall data changed after the smart controller ran. Rerun the smart controller (4).
+Nothing was saved.
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: Exiting program...
+----
+exit code: 0

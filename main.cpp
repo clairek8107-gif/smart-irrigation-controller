@@ -6,7 +6,6 @@
 #include <iostream>
 #include <sstream>
 #include <string>
-#include <limits>
 #include "controller.h"
 #include "simulation.h"
 #include "results.h"
@@ -49,9 +48,6 @@ int main() {
 
     results.setSimulation(&simulation);
 
-    bool timerComplete = false;
-    bool smartComplete = false;
-
     while (true) {
         showMenu();
 
@@ -68,81 +64,44 @@ int main() {
         }
 
         switch (choice) {
-            case 1: {
-                bool neededRain = !simulation.hasSimulationData();
-
+            case 1:
                 simulation.simulateSoilMoisture();
-
-                if (neededRain && simulation.hasSimulationData()) {
-                    cin.ignore(
-                        numeric_limits<streamsize>::max(), '\n'
-                    );
-                }
-
                 break;
-            }
 
             case 2:
+                // Results made from older rain are marked outdated by ResultsManager
                 simulation.simulateRainfall();
-
-                if (cin.good()) {
-                    cin.ignore(
-                        numeric_limits<streamsize>::max(), '\n'
-                    );
-                }
-
-                smartComplete = false;
-                results.setSmartWaterUsed(0.0);
                 break;
 
             case 3:
                 if (controller.runTimerController()) {
-                    results.setTimerWaterUsed(
-                        controller.getTimerWaterUsed()
+                    results.setTimerResult(
+                        controller.getTimerWaterUsed(),
+                        controller.getTimerDays()
                     );
-                    timerComplete = true;
                 }
                 break;
 
             case 4:
                 if (controller.runSmartController(simulation)) {
-                    results.setSmartWaterUsed(
-                        controller.getSmartWaterUsed()
+                    results.setSmartResult(
+                        controller.getSmartWaterUsed(),
+                        controller.getSmartDays()
                     );
-                    smartComplete = true;
                 }
                 break;
 
             case 5:
-                if (!timerComplete || !smartComplete) {
-                    cout << "Run both controllers first.\n";
-                } else if (controller.getTimerDays()
-                           != controller.getSmartDays()) {
-                    cout << "Simulation durations must match.\n";
-                } else {
-                    results.compareWaterUsage();
-                }
+                results.compareWaterUsage();
                 break;
 
             case 6:
-                if (!timerComplete || !smartComplete) {
-                    cout << "Complete both controllers "
-                         << "before exporting results.\n";
-                } else if (controller.getTimerDays()
-                           != controller.getSmartDays()) {
-                    cout << "Simulation durations must match.\n";
-                } else {
-                    results.saveResultsToCSV();
-                }
+                results.saveResultsToCSV();
                 break;
 
             case 7:
                 if (controller.changeSettings()) {
-                    timerComplete = false;
-                    smartComplete = false;
-
-                    results.setTimerWaterUsed(0.0);
-                    results.setSmartWaterUsed(0.0);
+                    results.clearAllResults();
                 }
                 break;
 

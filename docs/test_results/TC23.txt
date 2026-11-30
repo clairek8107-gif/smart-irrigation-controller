@@ -1,0 +1,57 @@
+INPUT: 7\\nabc\\n7\\n1\\nabc\\n0\\n
+----
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== CHANGE SETTINGS =====
+Current moisture threshold: 30%
+Current watering interval: 2 days
+Current water per session: 5 liters
+
+1. Change moisture threshold
+2. Change watering interval
+3. Change water per session
+0. Return to main menu
+Enter your choice: Invalid input.
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== CHANGE SETTINGS =====
+Current moisture threshold: 30%
+Current watering interval: 2 days
+Current water per session: 5 liters
+
+1. Change moisture threshold
+2. Change watering interval
+3. Change water per session
+0. Return to main menu
+Enter your choice: Enter new moisture threshold (0-100): Invalid threshold.
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: Exiting program...
+----
+exit code: 0
