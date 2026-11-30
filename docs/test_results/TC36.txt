@@ -1,0 +1,104 @@
+INPUT: 2\\n30\\n1\\n150\\n1\\n-3\\n1\\nabc\\n0\\n
+----
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== RAINFALL SIMULATION =====
+Enter number of simulation days (1-365, 30 or more recommended): 
+Day	Rain (mm)	Rain tomorrow?
+1	0		Yes
+2	9		No
+3	0		Yes
+4	11		No
+5	0		No
+6	0		No
+7	0		No
+8	0		No
+9	0		Yes
+10	14		Yes
+11	2		No
+12	0		No
+13	0		No
+14	0		No
+15	0		No
+16	0		No
+17	0		No
+18	0		No
+19	0		No
+20	0		No
+21	0		No
+22	0		Yes
+23	4		No
+24	0		No
+25	0		No
+26	0		No
+27	0		No
+28	0		No
+29	0		No
+30	0		No
+
+Rainy days: 5 of 30
+Total rainfall: 40 mm
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== SOIL MOISTURE SIMULATION =====
+
+Enter starting soil moisture (0-100 %, press Enter for 50): Invalid moisture. Enter a number from 0 to 100.
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== SOIL MOISTURE SIMULATION =====
+
+Enter starting soil moisture (0-100 %, press Enter for 50): Invalid moisture. Enter a number from 0 to 100.
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== SOIL MOISTURE SIMULATION =====
+
+Enter starting soil moisture (0-100 %, press Enter for 50): Invalid moisture. Enter a number from 0 to 100.
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: Exiting program...
+----
+exit code: 0

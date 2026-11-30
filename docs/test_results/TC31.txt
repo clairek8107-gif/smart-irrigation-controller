@@ -1,4 +1,4 @@
-INPUT: 2\\n12abc\\n0\\n
+INPUT: 3\\n366\\n3\\n365\\n0\\n
 ----
 
 ===== SMART IRRIGATION CONTROLLER =====
@@ -11,8 +11,389 @@ INPUT: 2\\n12abc\\n0\\n
 7. Change Settings
 0. Exit
 Enter your choice: 
-===== RAINFALL SIMULATION =====
-Enter number of simulation days (1-365, 30 or more recommended): Invalid number of days. Enter a whole number from 1 to 365.
+===== TIMER CONTROLLER =====
+Enter number of simulation days: Invalid number of days. Enter 1 to 365.
+
+===== SMART IRRIGATION CONTROLLER =====
+1. Run Soil Moisture Simulation
+2. Run Rainfall Simulation
+3. Run Timer Controller
+4. Run Smart Controller
+5. Compare Water Usage
+6. Save Results to CSV
+7. Change Settings
+0. Exit
+Enter your choice: 
+===== TIMER CONTROLLER =====
+Enter number of simulation days: 
+Watering every 2 days.
+Day 1: No watering
+Day 2: Watering - 5 liters
+Day 3: No watering
+Day 4: Watering - 5 liters
+Day 5: No watering
+Day 6: Watering - 5 liters
+Day 7: No watering
+Day 8: Watering - 5 liters
+Day 9: No watering
+Day 10: Watering - 5 liters
+Day 11: No watering
+Day 12: Watering - 5 liters
+Day 13: No watering
+Day 14: Watering - 5 liters
+Day 15: No watering
+Day 16: Watering - 5 liters
+Day 17: No watering
+Day 18: Watering - 5 liters
+Day 19: No watering
+Day 20: Watering - 5 liters
+Day 21: No watering
+Day 22: Watering - 5 liters
+Day 23: No watering
+Day 24: Watering - 5 liters
+Day 25: No watering
+Day 26: Watering - 5 liters
+Day 27: No watering
+Day 28: Watering - 5 liters
+Day 29: No watering
+Day 30: Watering - 5 liters
+Day 31: No watering
+Day 32: Watering - 5 liters
+Day 33: No watering
+Day 34: Watering - 5 liters
+Day 35: No watering
+Day 36: Watering - 5 liters
+Day 37: No watering
+Day 38: Watering - 5 liters
+Day 39: No watering
+Day 40: Watering - 5 liters
+Day 41: No watering
+Day 42: Watering - 5 liters
+Day 43: No watering
+Day 44: Watering - 5 liters
+Day 45: No watering
+Day 46: Watering - 5 liters
+Day 47: No watering
+Day 48: Watering - 5 liters
+Day 49: No watering
+Day 50: Watering - 5 liters
+Day 51: No watering
+Day 52: Watering - 5 liters
+Day 53: No watering
+Day 54: Watering - 5 liters
+Day 55: No watering
+Day 56: Watering - 5 liters
+Day 57: No watering
+Day 58: Watering - 5 liters
+Day 59: No watering
+Day 60: Watering - 5 liters
+Day 61: No watering
+Day 62: Watering - 5 liters
+Day 63: No watering
+Day 64: Watering - 5 liters
+Day 65: No watering
+Day 66: Watering - 5 liters
+Day 67: No watering
+Day 68: Watering - 5 liters
+Day 69: No watering
+Day 70: Watering - 5 liters
+Day 71: No watering
+Day 72: Watering - 5 liters
+Day 73: No watering
+Day 74: Watering - 5 liters
+Day 75: No watering
+Day 76: Watering - 5 liters
+Day 77: No watering
+Day 78: Watering - 5 liters
+Day 79: No watering
+Day 80: Watering - 5 liters
+Day 81: No watering
+Day 82: Watering - 5 liters
+Day 83: No watering
+Day 84: Watering - 5 liters
+Day 85: No watering
+Day 86: Watering - 5 liters
+Day 87: No watering
+Day 88: Watering - 5 liters
+Day 89: No watering
+Day 90: Watering - 5 liters
+Day 91: No watering
+Day 92: Watering - 5 liters
+Day 93: No watering
+Day 94: Watering - 5 liters
+Day 95: No watering
+Day 96: Watering - 5 liters
+Day 97: No watering
+Day 98: Watering - 5 liters
+Day 99: No watering
+Day 100: Watering - 5 liters
+Day 101: No watering
+Day 102: Watering - 5 liters
+Day 103: No watering
+Day 104: Watering - 5 liters
+Day 105: No watering
+Day 106: Watering - 5 liters
+Day 107: No watering
+Day 108: Watering - 5 liters
+Day 109: No watering
+Day 110: Watering - 5 liters
+Day 111: No watering
+Day 112: Watering - 5 liters
+Day 113: No watering
+Day 114: Watering - 5 liters
+Day 115: No watering
+Day 116: Watering - 5 liters
+Day 117: No watering
+Day 118: Watering - 5 liters
+Day 119: No watering
+Day 120: Watering - 5 liters
+Day 121: No watering
+Day 122: Watering - 5 liters
+Day 123: No watering
+Day 124: Watering - 5 liters
+Day 125: No watering
+Day 126: Watering - 5 liters
+Day 127: No watering
+Day 128: Watering - 5 liters
+Day 129: No watering
+Day 130: Watering - 5 liters
+Day 131: No watering
+Day 132: Watering - 5 liters
+Day 133: No watering
+Day 134: Watering - 5 liters
+Day 135: No watering
+Day 136: Watering - 5 liters
+Day 137: No watering
+Day 138: Watering - 5 liters
+Day 139: No watering
+Day 140: Watering - 5 liters
+Day 141: No watering
+Day 142: Watering - 5 liters
+Day 143: No watering
+Day 144: Watering - 5 liters
+Day 145: No watering
+Day 146: Watering - 5 liters
+Day 147: No watering
+Day 148: Watering - 5 liters
+Day 149: No watering
+Day 150: Watering - 5 liters
+Day 151: No watering
+Day 152: Watering - 5 liters
+Day 153: No watering
+Day 154: Watering - 5 liters
+Day 155: No watering
+Day 156: Watering - 5 liters
+Day 157: No watering
+Day 158: Watering - 5 liters
+Day 159: No watering
+Day 160: Watering - 5 liters
+Day 161: No watering
+Day 162: Watering - 5 liters
+Day 163: No watering
+Day 164: Watering - 5 liters
+Day 165: No watering
+Day 166: Watering - 5 liters
+Day 167: No watering
+Day 168: Watering - 5 liters
+Day 169: No watering
+Day 170: Watering - 5 liters
+Day 171: No watering
+Day 172: Watering - 5 liters
+Day 173: No watering
+Day 174: Watering - 5 liters
+Day 175: No watering
+Day 176: Watering - 5 liters
+Day 177: No watering
+Day 178: Watering - 5 liters
+Day 179: No watering
+Day 180: Watering - 5 liters
+Day 181: No watering
+Day 182: Watering - 5 liters
+Day 183: No watering
+Day 184: Watering - 5 liters
+Day 185: No watering
+Day 186: Watering - 5 liters
+Day 187: No watering
+Day 188: Watering - 5 liters
+Day 189: No watering
+Day 190: Watering - 5 liters
+Day 191: No watering
+Day 192: Watering - 5 liters
+Day 193: No watering
+Day 194: Watering - 5 liters
+Day 195: No watering
+Day 196: Watering - 5 liters
+Day 197: No watering
+Day 198: Watering - 5 liters
+Day 199: No watering
+Day 200: Watering - 5 liters
+Day 201: No watering
+Day 202: Watering - 5 liters
+Day 203: No watering
+Day 204: Watering - 5 liters
+Day 205: No watering
+Day 206: Watering - 5 liters
+Day 207: No watering
+Day 208: Watering - 5 liters
+Day 209: No watering
+Day 210: Watering - 5 liters
+Day 211: No watering
+Day 212: Watering - 5 liters
+Day 213: No watering
+Day 214: Watering - 5 liters
+Day 215: No watering
+Day 216: Watering - 5 liters
+Day 217: No watering
+Day 218: Watering - 5 liters
+Day 219: No watering
+Day 220: Watering - 5 liters
+Day 221: No watering
+Day 222: Watering - 5 liters
+Day 223: No watering
+Day 224: Watering - 5 liters
+Day 225: No watering
+Day 226: Watering - 5 liters
+Day 227: No watering
+Day 228: Watering - 5 liters
+Day 229: No watering
+Day 230: Watering - 5 liters
+Day 231: No watering
+Day 232: Watering - 5 liters
+Day 233: No watering
+Day 234: Watering - 5 liters
+Day 235: No watering
+Day 236: Watering - 5 liters
+Day 237: No watering
+Day 238: Watering - 5 liters
+Day 239: No watering
+Day 240: Watering - 5 liters
+Day 241: No watering
+Day 242: Watering - 5 liters
+Day 243: No watering
+Day 244: Watering - 5 liters
+Day 245: No watering
+Day 246: Watering - 5 liters
+Day 247: No watering
+Day 248: Watering - 5 liters
+Day 249: No watering
+Day 250: Watering - 5 liters
+Day 251: No watering
+Day 252: Watering - 5 liters
+Day 253: No watering
+Day 254: Watering - 5 liters
+Day 255: No watering
+Day 256: Watering - 5 liters
+Day 257: No watering
+Day 258: Watering - 5 liters
+Day 259: No watering
+Day 260: Watering - 5 liters
+Day 261: No watering
+Day 262: Watering - 5 liters
+Day 263: No watering
+Day 264: Watering - 5 liters
+Day 265: No watering
+Day 266: Watering - 5 liters
+Day 267: No watering
+Day 268: Watering - 5 liters
+Day 269: No watering
+Day 270: Watering - 5 liters
+Day 271: No watering
+Day 272: Watering - 5 liters
+Day 273: No watering
+Day 274: Watering - 5 liters
+Day 275: No watering
+Day 276: Watering - 5 liters
+Day 277: No watering
+Day 278: Watering - 5 liters
+Day 279: No watering
+Day 280: Watering - 5 liters
+Day 281: No watering
+Day 282: Watering - 5 liters
+Day 283: No watering
+Day 284: Watering - 5 liters
+Day 285: No watering
+Day 286: Watering - 5 liters
+Day 287: No watering
+Day 288: Watering - 5 liters
+Day 289: No watering
+Day 290: Watering - 5 liters
+Day 291: No watering
+Day 292: Watering - 5 liters
+Day 293: No watering
+Day 294: Watering - 5 liters
+Day 295: No watering
+Day 296: Watering - 5 liters
+Day 297: No watering
+Day 298: Watering - 5 liters
+Day 299: No watering
+Day 300: Watering - 5 liters
+Day 301: No watering
+Day 302: Watering - 5 liters
+Day 303: No watering
+Day 304: Watering - 5 liters
+Day 305: No watering
+Day 306: Watering - 5 liters
+Day 307: No watering
+Day 308: Watering - 5 liters
+Day 309: No watering
+Day 310: Watering - 5 liters
+Day 311: No watering
+Day 312: Watering - 5 liters
+Day 313: No watering
+Day 314: Watering - 5 liters
+Day 315: No watering
+Day 316: Watering - 5 liters
+Day 317: No watering
+Day 318: Watering - 5 liters
+Day 319: No watering
+Day 320: Watering - 5 liters
+Day 321: No watering
+Day 322: Watering - 5 liters
+Day 323: No watering
+Day 324: Watering - 5 liters
+Day 325: No watering
+Day 326: Watering - 5 liters
+Day 327: No watering
+Day 328: Watering - 5 liters
+Day 329: No watering
+Day 330: Watering - 5 liters
+Day 331: No watering
+Day 332: Watering - 5 liters
+Day 333: No watering
+Day 334: Watering - 5 liters
+Day 335: No watering
+Day 336: Watering - 5 liters
+Day 337: No watering
+Day 338: Watering - 5 liters
+Day 339: No watering
+Day 340: Watering - 5 liters
+Day 341: No watering
+Day 342: Watering - 5 liters
+Day 343: No watering
+Day 344: Watering - 5 liters
+Day 345: No watering
+Day 346: Watering - 5 liters
+Day 347: No watering
+Day 348: Watering - 5 liters
+Day 349: No watering
+Day 350: Watering - 5 liters
+Day 351: No watering
+Day 352: Watering - 5 liters
+Day 353: No watering
+Day 354: Watering - 5 liters
+Day 355: No watering
+Day 356: Watering - 5 liters
+Day 357: No watering
+Day 358: Watering - 5 liters
+Day 359: No watering
+Day 360: Watering - 5 liters
+Day 361: No watering
+Day 362: Watering - 5 liters
+Day 363: No watering
+Day 364: Watering - 5 liters
+Day 365: No watering
+
+Total water used: 910 liters
 
 ===== SMART IRRIGATION CONTROLLER =====
 1. Run Soil Moisture Simulation
