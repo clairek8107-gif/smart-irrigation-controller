@@ -1,0 +1,9 @@
+# Smart Irrigation Controller
+# EECE 2140 - Team 8
+# Nyesha Sinha and Claire Kwon
+
+Software requirements:
+- C++17-compatible compiler (GCC/g++ or Clang/clang++)
+- C++ Standard Library
+
+No external libraries or packages are required.
