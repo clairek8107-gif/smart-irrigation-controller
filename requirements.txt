@@ -6,4 +6,15 @@ Software requirements:
 - C++17-compatible compiler (GCC/g++ or Clang/clang++)
 - C++ Standard Library
 
-No external libraries or packages are required.
+Automated testing requirements:
+- Bash
+- Standard command-line utilities (grep, mktemp, cat, rm)
+
+Optional development tools:
+- Git
+- Visual Studio Code
+
+Optional visualization tools:
+- Microsoft Excel or Google Sheets
+
+No external C++ libraries or packages are required.
