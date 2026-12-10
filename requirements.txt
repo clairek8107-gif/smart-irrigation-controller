@@ -1,0 +1,20 @@
+# Smart Irrigation Controller
+# EECE 2140 - Team 8
+# Nyesha Sinha and Claire Kwon
+
+Software requirements:
+- C++17-compatible compiler (GCC/g++ or Clang/clang++)
+- C++ Standard Library
+
+Automated testing requirements:
+- Bash
+- Standard command-line utilities (grep, mktemp, cat, rm)
+
+Optional development tools:
+- Git
+- Visual Studio Code
+
+Optional visualization tools:
+- Microsoft Excel or Google Sheets
+
+No external C++ libraries or packages are required.
